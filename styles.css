@@ -897,3 +897,153 @@ h3 {
 .profile-row .facebook-icon {
   font-size: 2rem;
 }
+/* Contact page clean rebuild */
+.contact-clean-section {
+  padding-top: 28px;
+}
+
+.contact-clean-grid {
+  width: min(1120px, 100%);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 0.68fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-email-panel {
+  min-height: 360px;
+  padding: clamp(28px, 5vw, 52px);
+  border: 1px solid rgba(0, 111, 106, 0.18);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f7fbf8 58%, #fff9f4 100%);
+  box-shadow: 0 20px 60px rgba(23, 32, 29, 0.08);
+}
+
+.contact-soft-label,
+.contact-link-name {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--green);
+  font-size: 0.86rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.contact-email {
+  display: inline-block;
+  max-width: 100%;
+  margin-bottom: 22px;
+  color: var(--ink);
+  font-size: clamp(1.45rem, 3.2vw, 2.65rem);
+  font-weight: 800;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+
+.contact-note {
+  max-width: 620px;
+  margin-bottom: 28px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.contact-links-panel {
+  display: grid;
+  gap: 12px;
+}
+
+.contact-link {
+  display: grid !important;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  min-height: 88px;
+  padding: 18px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(23, 32, 29, 0.1);
+  border-radius: 14px;
+  box-shadow: 0 10px 34px rgba(23, 32, 29, 0.06);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(0, 111, 106, 0.36);
+  box-shadow: 0 18px 44px rgba(23, 32, 29, 0.1);
+}
+
+.contact-link strong {
+  display: block;
+  color: var(--graphite);
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.contact-mark {
+  display: grid !important;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 !important;
+  border-radius: 13px;
+  color: #ffffff !important;
+  font-size: 1rem !important;
+  font-weight: 850;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.scholar-link .contact-mark {
+  background: linear-gradient(135deg, #4285f4, #34a853 48%, #fbbc05 72%, #ea4335);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem !important;
+}
+
+.github-link .contact-mark {
+  background: #24292f;
+}
+
+.orcid-link .contact-mark {
+  background: #a6ce39;
+}
+
+.facebook-link .contact-mark {
+  background: #1877f2;
+  font-family: Arial, sans-serif;
+  font-size: 1.6rem !important;
+}
+
+.cv-link .contact-mark {
+  background: linear-gradient(135deg, var(--copper), #d99b6b);
+}
+
+@media (max-width: 900px) {
+  .contact-clean-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .contact-clean-section {
+    padding-top: 12px;
+  }
+
+  .contact-email-panel {
+    min-height: 0;
+  }
+
+  .contact-link {
+    grid-template-columns: 44px minmax(0, 1fr);
+    min-height: 80px;
+    padding: 15px;
+  }
+
+  .contact-mark {
+    width: 44px;
+    height: 44px;
+  }
+}
