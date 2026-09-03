@@ -29,6 +29,16 @@ body {
   line-height: 1.65;
 }
 
+:lang(zh-Hans) body {
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+}
+
+:lang(zh-Hans) h1,
+:lang(zh-Hans) h2,
+:lang(zh-Hans) .brand {
+  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -80,6 +90,22 @@ a {
 .nav-links a[aria-current="page"] {
   color: var(--ink);
   border-color: var(--copper);
+}
+
+.nav-links .language-link {
+  margin-left: 4px;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.nav-links .language-link:hover,
+.nav-links .language-link:focus-visible {
+  border-color: var(--teal);
+  background: var(--surface);
 }
 
 .hero {
@@ -614,6 +640,10 @@ h3 {
     gap: 12px;
     overflow-x: auto;
     padding-bottom: 4px;
+  }
+
+  .nav-links .language-link {
+    margin-left: auto;
   }
 
   .hero {

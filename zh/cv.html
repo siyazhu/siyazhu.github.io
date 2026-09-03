@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>个人履历 | Siya Zhu</title>
+    <meta name="description" content="Siya Zhu 的网页版个人履历与 PDF 下载。">
+    <link rel="alternate" hreflang="en" href="https://www.siyalab.com/cv.html">
+    <link rel="alternate" hreflang="zh-Hans" href="https://www.siyalab.com/zh/cv.html">
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html">Siya Zhu</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">主页</a>
+        <a href="research.html">研究</a>
+        <a href="publications.html">论文</a>
+        <a aria-current="page" href="cv.html">CV</a>
+        <a href="contact.html">联系</a>
+        <a class="language-link" lang="en" href="../cv.html" aria-label="Switch to English">EN</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero compact">
+        <p class="eyebrow">个人履历</p>
+        <h1>学术履历</h1>
+        <p class="lead">
+          下方提供便于在线阅读的履历，同时可以在浏览器中查看或下载原始 PDF 版本。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="../assets/Siya-Zhu-CV.pdf">下载 PDF</a>
+          <a class="button" href="#pdf-viewer">在线查看</a>
+        </div>
+      </section>
+
+      <section class="section cv-layout">
+        <aside class="cv-sidebar">
+          <h2>Siya Zhu, Ph.D.</h2>
+          <p>计算材料科学研究者</p>
+          <a href="mailto:siyazhu1@gmail.com">siyazhu1@gmail.com</a>
+          <a href="https://scholar.google.com/citations?user=JOQF5vgAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
+          <a href="https://github.com/siyazhu">GitHub</a>
+          <a href="https://orcid.org/0000-0003-0394-4050">ORCID</a>
+        </aside>
+
+        <div class="cv-main">
+          <section class="cv-section">
+            <h2>个人简介</h2>
+            <p>
+              专注于热力学与原子尺度模拟的计算材料科学研究者，研究方法包括第一性原理计算、
+              分子动力学、蒙特卡洛模拟，以及机器学习驱动的材料发现。
+            </p>
+          </section>
+
+          <section class="cv-section">
+            <h2>工作经历</h2>
+            <ol class="timeline">
+              <li>
+                <span>2024 年 6 月至今</span>
+                <strong>博士后研究员，Texas A&amp;M University</strong>
+                <p>合金热力学、基于机器学习势的相图计算、合金力学稳定性与高熵合金中的间隙原子。</p>
+              </li>
+              <li>
+                <span>2023 年 6 月至 2024 年 5 月</span>
+                <strong>博士后研究员，Brown University</strong>
+                <p>CALPHAD 建模、合金相图计算，以及块体金属玻璃的原子结构与力学性能。</p>
+              </li>
+              <li>
+                <span>2021 年 6 月至 12 月</span>
+                <strong>学生实习生，Lawrence Livermore National Laboratory</strong>
+                <p>无轨道密度泛函理论与高熵合金的团簇展开建模。</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="cv-section">
+            <h2>教育经历</h2>
+            <ol class="timeline">
+              <li>
+                <span>2016 年 9 月至 2023 年 5 月</span>
+                <strong>博士，Brown University</strong>
+                <p>材料科学与工程</p>
+              </li>
+              <li>
+                <span>2012 年 9 月至 2016 年 6 月</span>
+                <strong>学士，北京大学</strong>
+                <p>材料科学与工程</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="cv-section">
+            <h2>科研软件</h2>
+            <div class="tag-list">
+              <a href="https://github.com/siyazhu/MAST">MAST</a>
+              <a href="https://github.com/dogusariturk/PhaseForge">PhaseForge</a>
+              <a href="https://github.com/dogusariturk/PhaseForgePlus">PhaseForgePlus</a>
+              <a href="https://github.com/siyazhu/PAIPAI">PAIPAI</a>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2>专业技能</h2>
+            <p>Python, C++, C, Java, MATLAB, LaTeX, VASP, LAMMPS, CALPHAD, ATAT.</p>
+            <p>语言：中文、英文。</p>
+          </section>
+        </div>
+      </section>
+
+      <section id="pdf-viewer" class="section tinted">
+        <div class="section-heading">
+          <p class="section-kicker">PDF</p>
+          <h2>原始 CV</h2>
+        </div>
+        <div class="pdf-frame">
+          <object data="../assets/Siya-Zhu-CV.pdf" type="application/pdf">
+            <p>
+              当前浏览器无法显示 PDF 预览。
+              <a href="../assets/Siya-Zhu-CV.pdf">下载 CV PDF。</a>
+            </p>
+          </object>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; <span data-year></span> Siya Zhu</span>
+      <a href="../assets/Siya-Zhu-CV.pdf">下载 CV</a>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
