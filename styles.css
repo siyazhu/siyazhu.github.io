@@ -30,13 +30,14 @@ body {
 }
 
 :lang(zh-Hans) body {
-  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-family: "Microsoft YaHei", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
 }
 
 :lang(zh-Hans) h1,
 :lang(zh-Hans) h2,
+:lang(zh-Hans) h3,
 :lang(zh-Hans) .brand {
-  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  font-family: "Microsoft YaHei", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
 }
 
 a {
@@ -1514,7 +1515,7 @@ h3 {
 }
 
 :lang(zh-Hans) .publication-list.detailed h3 {
-  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-family: "Microsoft YaHei", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
 }
 
 .publication-list.detailed .pub-summary {
@@ -1591,7 +1592,7 @@ h3 {
 }
 
 :lang(zh-Hans) .news-deck {
-  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  font-family: "Microsoft YaHei", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
 }
 
 .opportunity-facts {
@@ -1644,7 +1645,7 @@ h3 {
 }
 
 :lang(zh-Hans) .news-copy-grid h3 {
-  font-family: "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  font-family: "Microsoft YaHei", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
 }
 
 .news-copy-grid p {
