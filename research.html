@@ -23,53 +23,168 @@
     </header>
 
     <main>
-      <section class="page-hero compact">
-        <p class="eyebrow">Research</p>
-        <h1>Work Areas</h1>
-        <p class="lead">
-          This page is set up as a scaffold for more detailed project descriptions,
-          figures, datasets, and software links.
-        </p>
+      <section class="research-hero">
+        <div class="research-hero-copy">
+          <p class="eyebrow">Complex alloy research</p>
+          <h1>From atomic configurations to phase stability.</h1>
+          <p class="lead">
+            I develop atomistic, thermodynamic, and machine-learning methods to connect
+            local chemical environments with finite-temperature stability, phase diagrams,
+            defects, and mechanical behavior in compositionally complex materials.
+          </p>
+        </div>
+        <figure class="research-hero-visual">
+          <img src="assets/research-overview.png" alt="Atomic structures and modeling concepts for complex alloys">
+          <figcaption>Structure representation, statistical sampling, energetics, and thermodynamic modeling.</figcaption>
+        </figure>
       </section>
 
-      <section class="section">
-        <div class="research-stack">
-          <article class="research-block">
-            <p class="section-kicker">Theme 01</p>
-            <h2>Alloy Thermodynamics and Phase Diagrams</h2>
+      <section class="section research-foundation">
+        <div class="research-foundation-grid">
+          <div>
+            <p class="section-kicker">Core question</p>
+            <h2>How do high-dimensional alloys select structures and phases?</h2>
+          </div>
+          <div class="research-foundation-copy">
             <p>
-              CALPHAD modeling, phase stability calculations, and phase diagram prediction
-              for complex alloys using machine-learning interatomic potentials and
-              high-throughput workflows.
+              Complex alloys combine vast composition spaces, non-ideal atomic structures,
+              coupled free-energy contributions, and limited experimental data. My work
+              builds transferable descriptions that remain physically grounded while
+              reaching the scales required for materials design.
             </p>
-            <a href="publications.html#phase-diagrams">Related publications</a>
+            <div class="research-method-line" aria-label="Research workflow">
+              <span>Atomic structure</span>
+              <span>Energy and sampling</span>
+              <span>Free energy and phase stability</span>
+              <span>Data and experimental feedback</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research-stories" aria-label="Research themes">
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">01</p>
+            <p class="section-kicker">Thermodynamics and phase diagrams</p>
+            <h2>Predicting finite-temperature stability from atomic interactions</h2>
+            <p>
+              I combine density functional theory, special quasirandom structures, cluster
+              expansion, Monte Carlo sampling, CALPHAD, and machine-learning interatomic
+              potentials to calculate phase stability across multicomponent alloy spaces.
+            </p>
+            <p>
+              PhaseForge automates the path from structure generation and energy evaluation
+              to free-energy fitting, mechanical-instability treatment, and phase diagram
+              prediction. PhaseForgePlus incorporates experimental evidence to refine
+              physically constrained thermodynamic models.
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/dogusariturk/PhaseForge">PhaseForge</a>
+              <a href="publications.html#phase-diagrams">Selected papers</a>
+            </div>
+          </div>
+          <figure class="research-story-visual">
+            <img src="assets/phaseforge-workflow.png" alt="PhaseForge workflow for machine-learning-potential-assisted phase diagram prediction">
+            <figcaption>PhaseForge connects machine-learning potentials with atomistic and CALPHAD workflows.</figcaption>
+          </figure>
+        </article>
+
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">02</p>
+            <p class="section-kicker">Metallic glasses</p>
+            <h2>Representative amorphous structures and shear localization</h2>
+            <p>
+              Metallic glasses require models that retain realistic short-range geometry
+              without the cost of very large atomistic cells. I introduced Special Glass
+              Structures and developed MAST to optimize compact models against geometric
+              and topological descriptors from larger amorphous systems.
+            </p>
+            <p>
+              These models enable higher-accuracy calculations and controlled studies of
+              how density fluctuations, local free volume, and cooperative rearrangements
+              contribute to shear-band formation.
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/siyazhu/MAST">MAST</a>
+              <a href="publications.html#metallic-glass-shear">Selected papers</a>
+            </div>
+          </div>
+          <figure class="research-story-visual wide-visual">
+            <img src="assets/metallic-glass-shear.png" alt="Atomistic simulations showing density-fluctuation-induced shear localization in metallic glass">
+            <figcaption>Controlled low-density regions reveal the onset and evolution of shear localization.</figcaption>
+          </figure>
+        </article>
+
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">03</p>
+            <p class="section-kicker">Defects and interstitials</p>
+            <h2>Searching complex defect environments with Monte Carlo and ML potentials</h2>
+            <p>
+              Interstitial solutes, surfaces, grain boundaries, dislocations, and vacancies
+              create enormous configuration spaces in high-entropy and refractory alloys.
+              I study segregation, local chemical environments, and defect stabilization
+              through hierarchical sampling and atomistic relaxation.
+            </p>
+            <p>
+              PAIPAI combines Monte Carlo exploration with machine-learning-potential
+              optimization and energy evaluation to identify low-energy configurations at
+              both zero and finite temperature.
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/siyazhu/PAIPAI">PAIPAI</a>
+              <a href="publications.html#defective-hea">Selected papers</a>
+            </div>
+          </div>
+          <figure class="research-story-visual">
+            <img src="assets/paipai-workflow.jpg" alt="PAIPAI workflow for sampling interstitial and defect configurations in complex alloys">
+            <figcaption>Hierarchical sampling links candidate structures, local environments, and energetic stability.</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="section tinted research-software-section">
+        <div class="section-heading">
+          <p class="section-kicker">Open research infrastructure</p>
+          <h2>Software built around scientific questions</h2>
+        </div>
+        <div class="research-software-list">
+          <article>
+            <div><span>Lead co-developer</span><h3>PhaseForge</h3><p>High-throughput alloy phase diagrams and MLIP evaluation.</p></div>
+            <div class="software-actions"><a href="https://github.com/dogusariturk/PhaseForge">GitHub</a><a href="https://doi.org/10.5281/zenodo.15730912">DOI</a></div>
           </article>
-          <article class="research-block">
-            <p class="section-kicker">Theme 02</p>
-            <h2>Defects, Interstitials, and High-entropy Alloys</h2>
-            <p>
-              Structure search and low-energy configuration discovery in defective
-              high-entropy alloys using Monte Carlo sampling, atomistic simulation, and
-              machine-learning potentials.
-            </p>
-            <a href="https://github.com/siyazhu/PAIPAI">PAIPAI software</a>
+          <article>
+            <div><span>Collaborative developer</span><h3>PhaseForgePlus</h3><p>Physically constrained CALPHAD models refined with experimental data.</p></div>
+            <div class="software-actions"><a href="https://github.com/dogusariturk/PhaseForgePlus">GitHub</a><a href="https://doi.org/10.5281/zenodo.17519087">DOI</a></div>
           </article>
-          <article class="research-block">
-            <p class="section-kicker">Theme 03</p>
-            <h2>Metallic Glasses and Amorphous Structures</h2>
-            <p>
-              Special Glass Structures, density fluctuations, shear band formation, and
-              structure-property relationships in bulk metallic glasses.
-            </p>
-            <a href="https://github.com/siyazhu/MAST">MAST software</a>
+          <article>
+            <div><span>Independent developer</span><h3>MAST</h3><p>Compact representative structures for amorphous alloys.</p></div>
+            <div class="software-actions"><a href="https://github.com/siyazhu/MAST">GitHub</a><a href="https://doi.org/10.5281/zenodo.21480115">DOI</a></div>
           </article>
-          <article class="research-block muted-block">
-            <p class="section-kicker">Coming next</p>
-            <h2>Project Narratives</h2>
-            <p>
-              Add fuller descriptions here later: research questions, representative
-              figures, methods, collaborators, selected papers, and reproducible code.
-            </p>
+          <article>
+            <div><span>Independent developer</span><h3>PAIPAI</h3><p>Structure search in complex alloys with interstitials and defects.</p></div>
+            <div class="software-actions"><a href="https://github.com/siyazhu/PAIPAI">GitHub</a><a href="https://doi.org/10.5281/zenodo.21480012">DOI</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section research-outlook">
+        <div class="section-heading">
+          <p class="section-kicker">Research outlook</p>
+          <h2>From reusable methods to shared materials infrastructure</h2>
+        </div>
+        <div class="outlook-grid">
+          <article>
+            <span>01</span>
+            <h3>High-dimensional phase diagrams and data</h3>
+            <p>Unify atomistic, thermodynamic, and experimental evidence in standardized high-throughput workflows and reusable alloy databases.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Non-ideal structures and AI models</h3>
+            <p>Generate defect-focused datasets, train models for structure and property prediction, and close the loop with experimental validation.</p>
           </article>
         </div>
       </section>

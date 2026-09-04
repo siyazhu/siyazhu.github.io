@@ -23,48 +23,158 @@
     </header>
 
     <main>
-      <section class="page-hero compact">
-        <p class="eyebrow">研究</p>
-        <h1>研究方向</h1>
-        <p class="lead">
-          本页将用于展示更详细的项目介绍、代表性图像、数据集与科研软件链接。
-        </p>
+      <section class="research-hero">
+        <div class="research-hero-copy">
+          <p class="eyebrow">复杂合金研究</p>
+          <h1>从原子构型到相稳定性</h1>
+          <p class="lead">
+            我致力于发展原子尺度模拟、热力学建模与机器学习方法，建立局域化学环境与
+            有限温度相稳定性、相图、缺陷行为和力学性能之间的定量联系。
+          </p>
+        </div>
+        <figure class="research-hero-visual">
+          <img src="../assets/research-overview.png" alt="复杂合金的原子结构与计算建模方法">
+          <figcaption>结构表示、统计采样、能量计算与热力学建模。</figcaption>
+        </figure>
       </section>
 
-      <section class="section">
-        <div class="research-stack">
-          <article class="research-block">
-            <p class="section-kicker">方向 01</p>
-            <h2>合金热力学与相图</h2>
+      <section class="section research-foundation">
+        <div class="research-foundation-grid">
+          <div>
+            <p class="section-kicker">核心问题</p>
+            <h2>高维复杂合金如何选择其结构与物相？</h2>
+          </div>
+          <div class="research-foundation-copy">
             <p>
-              结合 CALPHAD 建模、相稳定性计算、机器学习原子间势与高通量工作流，
-              研究复杂合金的热力学性质并预测相图。
+              复杂合金具有成分空间高维、非理想原子结构复杂、多类自由能贡献耦合和实验数据
+              稀缺等特征。我的研究以物理机制为基础，构建可迁移且能够服务材料设计的计算方法。
             </p>
-            <a href="publications.html#phase-diagrams">相关论文</a>
+            <div class="research-method-line" aria-label="研究工作流">
+              <span>原子结构</span>
+              <span>能量计算与统计采样</span>
+              <span>自由能与相稳定性</span>
+              <span>数据与实验反馈</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research-stories" aria-label="研究主题">
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">01</p>
+            <p class="section-kicker">热力学与相图</p>
+            <h2>从原子相互作用预测有限温度相稳定性</h2>
+            <p>
+              我结合密度泛函理论、特殊准随机结构、团簇展开、蒙特卡洛采样、CALPHAD 与
+              机器学习原子势，研究多组元合金成分空间中的相稳定性。
+            </p>
+            <p>
+              PhaseForge 将结构生成、能量计算、自由能拟合、力学不稳定相处理与相图预测
+              整合为自动化流程；PhaseForgePlus 进一步结合实验数据，优化具有物理约束的
+              热力学模型。
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/dogusariturk/PhaseForge">PhaseForge</a>
+              <a href="publications.html#phase-diagrams">代表论文</a>
+            </div>
+          </div>
+          <figure class="research-story-visual">
+            <img src="../assets/phaseforge-workflow.png" alt="机器学习势辅助相图预测的 PhaseForge 工作流程">
+            <figcaption>PhaseForge 连接机器学习原子势、原子尺度模拟与 CALPHAD 工作流。</figcaption>
+          </figure>
+        </article>
+
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">02</p>
+            <p class="section-kicker">金属玻璃</p>
+            <h2>非晶代表性结构与剪切局域化</h2>
+            <p>
+              金属玻璃模型既要保留真实的短程几何特征，又要控制原子数以支持高精度计算。
+              我提出特殊玻璃结构，并开发 MAST，通过大尺度非晶体系的几何与拓扑描述符优化
+              小尺度代表性结构。
+            </p>
+            <p>
+              这些模型可用于更高精度的性质计算，并能够系统研究密度涨落、局域自由体积与
+              协同塑性重排如何促进剪切带形成。
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/siyazhu/MAST">MAST</a>
+              <a href="publications.html#metallic-glass-shear">代表论文</a>
+            </div>
+          </div>
+          <figure class="research-story-visual wide-visual">
+            <img src="../assets/metallic-glass-shear.png" alt="金属玻璃中由密度涨落诱导的剪切局域化原子模拟">
+            <figcaption>通过可控低密度区域观察剪切局域化的形成与演化。</figcaption>
+          </figure>
+        </article>
+
+        <article class="research-story">
+          <div class="research-story-copy">
+            <p class="research-index">03</p>
+            <p class="section-kicker">缺陷与间隙原子</p>
+            <h2>结合蒙特卡洛与机器学习势搜索复杂缺陷环境</h2>
+            <p>
+              间隙溶质、表面、晶界、位错与空位使高熵和难熔合金具有巨大的构型空间。
+              我通过多层级采样与原子结构弛豫研究元素偏聚、局域化学环境与缺陷稳定化机制。
+            </p>
+            <p>
+              PAIPAI 将蒙特卡洛构型探索、机器学习势结构优化与能量评估结合，用于搜索零温
+              与有限温度下的低能构型。
+            </p>
+            <div class="research-links">
+              <a href="https://github.com/siyazhu/PAIPAI">PAIPAI</a>
+              <a href="publications.html#defective-hea">代表论文</a>
+            </div>
+          </div>
+          <figure class="research-story-visual">
+            <img src="../assets/paipai-workflow.jpg" alt="PAIPAI 对复杂合金间隙原子与缺陷构型进行采样的工作流程">
+            <figcaption>多层级采样连接候选结构、局域环境与能量稳定性。</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="section tinted research-software-section">
+        <div class="section-heading">
+          <p class="section-kicker">开源科研基础设施</p>
+          <h2>围绕科学问题构建的软件</h2>
+        </div>
+        <div class="research-software-list">
+          <article>
+            <div><span>主导合作开发</span><h3>PhaseForge</h3><p>高通量合金相图计算与机器学习原子势评价。</p></div>
+            <div class="software-actions"><a href="https://github.com/dogusariturk/PhaseForge">GitHub</a><a href="https://doi.org/10.5281/zenodo.15730912">DOI</a></div>
           </article>
-          <article class="research-block">
-            <p class="section-kicker">方向 02</p>
-            <h2>缺陷、间隙原子与高熵合金</h2>
-            <p>
-              利用蒙特卡洛采样、原子尺度模拟与机器学习势，搜索含缺陷高熵合金的结构，
-              并发现其低能构型。
-            </p>
-            <a href="https://github.com/siyazhu/PAIPAI">PAIPAI 软件</a>
+          <article>
+            <div><span>合作开发</span><h3>PhaseForgePlus</h3><p>结合实验数据优化具有物理约束的 CALPHAD 模型。</p></div>
+            <div class="software-actions"><a href="https://github.com/dogusariturk/PhaseForgePlus">GitHub</a><a href="https://doi.org/10.5281/zenodo.17519087">DOI</a></div>
           </article>
-          <article class="research-block">
-            <p class="section-kicker">方向 03</p>
-            <h2>金属玻璃与非晶结构</h2>
-            <p>
-              研究特殊玻璃结构、密度涨落、剪切带形成，以及块体金属玻璃中的构效关系。
-            </p>
-            <a href="https://github.com/siyazhu/MAST">MAST 软件</a>
+          <article>
+            <div><span>独立开发与维护</span><h3>MAST</h3><p>构建非晶合金的小尺度代表性结构。</p></div>
+            <div class="software-actions"><a href="https://github.com/siyazhu/MAST">GitHub</a><a href="https://doi.org/10.5281/zenodo.21480115">DOI</a></div>
           </article>
-          <article class="research-block muted-block">
-            <p class="section-kicker">后续更新</p>
-            <h2>项目介绍</h2>
-            <p>
-              后续将在此补充研究问题、代表性图像、研究方法、合作者、精选论文与可复现代码。
-            </p>
+          <article>
+            <div><span>独立开发与维护</span><h3>PAIPAI</h3><p>搜索含间隙原子与缺陷的复杂合金结构。</p></div>
+            <div class="software-actions"><a href="https://github.com/siyazhu/PAIPAI">GitHub</a><a href="https://doi.org/10.5281/zenodo.21480012">DOI</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section research-outlook">
+        <div class="section-heading">
+          <p class="section-kicker">未来方向</p>
+          <h2>从可复用方法走向共享材料研究基础设施</h2>
+        </div>
+        <div class="outlook-grid">
+          <article>
+            <span>01</span>
+            <h3>高维相图与材料数据</h3>
+            <p>在标准化高通量工作流中融合原子尺度计算、热力学模型与实验信息，建设可复用的合金数据库。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>非理想结构与人工智能模型</h3>
+            <p>生成面向缺陷结构的专题数据，训练结构与性质预测模型，并通过实验验证形成迭代闭环。</p>
           </article>
         </div>
       </section>
