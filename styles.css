@@ -1745,3 +1745,202 @@ h3 {
     padding: 24px;
   }
 }
+
+/* Denser desktop rhythm */
+@media (min-width: 901px) {
+  .site-header {
+    min-height: 62px;
+    padding-inline: 40px;
+  }
+
+  .hero {
+    width: min(1440px, 100%);
+    min-height: 560px;
+    margin-inline: auto;
+    padding: 40px 44px 52px;
+    gap: 46px;
+  }
+
+  .hero h1 {
+    max-width: 610px;
+    margin-bottom: 16px;
+    font-size: 5.2rem;
+    line-height: 0.98;
+  }
+
+  .hero .lead {
+    max-width: 650px;
+    margin-bottom: 24px;
+  }
+
+  .hero-visual {
+    min-height: 0;
+  }
+
+  .hero-visual img {
+    width: 100%;
+    height: 480px;
+    max-height: none;
+  }
+
+  .section {
+    padding-block: 64px;
+  }
+
+  .section-heading {
+    margin-bottom: 34px;
+  }
+
+  .page-hero {
+    padding: 64px 0 42px;
+  }
+
+  .page-hero.compact {
+    min-height: 290px;
+  }
+
+  .page-hero h1 {
+    font-size: 4.35rem;
+  }
+
+  .intro-grid {
+    gap: 40px;
+  }
+
+  .intro-grid h2 {
+    font-size: 3.15rem;
+  }
+
+  .feature-grid-five .feature-card {
+    min-height: 205px;
+    padding: 22px;
+  }
+
+  .feature-grid-five .feature-card span {
+    margin-bottom: 26px;
+  }
+
+  .software-list {
+    gap: 8px;
+  }
+
+  .software-item {
+    padding-block: 18px;
+  }
+
+  .news-preview {
+    gap: 20px 56px;
+  }
+
+  .news-preview h2 {
+    font-size: 2.35rem;
+  }
+
+  .research-hero {
+    min-height: 500px;
+    padding: 46px 0 54px;
+    gap: 48px;
+  }
+
+  .research-hero h1 {
+    font-size: 3.35rem;
+  }
+
+  .research-foundation-grid {
+    gap: 58px;
+  }
+
+  .research-foundation-grid h2 {
+    font-size: 2.7rem;
+  }
+
+  .research-story,
+  .research-story + .research-story {
+    gap: 52px;
+    padding-block: 62px;
+  }
+
+  .research-story:first-child {
+    padding-top: 24px;
+  }
+
+  .research-story h2 {
+    font-size: 2.35rem;
+  }
+
+  .research-index {
+    margin-bottom: 24px;
+  }
+
+  .research-story-visual {
+    padding: 18px;
+  }
+
+  .research-software-list article {
+    padding-block: 18px;
+  }
+
+  .outlook-grid {
+    gap: 42px;
+  }
+
+  .publication-list.detailed {
+    gap: 14px;
+  }
+
+  .publication-list.detailed li {
+    padding-block: 21px 23px;
+  }
+
+  .publication-list.detailed .pub-summary {
+    margin-bottom: 12px;
+    line-height: 1.62;
+  }
+
+  .cv-layout {
+    gap: 44px;
+  }
+
+  .cv-main {
+    gap: 26px;
+  }
+
+  .cv-section {
+    padding-bottom: 22px;
+  }
+
+  .timeline {
+    gap: 17px;
+  }
+
+  .contact-clean-section {
+    padding-top: 18px;
+  }
+
+  .contact-email-panel {
+    min-height: 320px;
+    padding: 38px;
+  }
+
+  .contact-link {
+    min-height: 76px;
+    padding: 14px 16px;
+  }
+
+  .news-article-wrap {
+    padding-top: 44px;
+  }
+
+  .news-article-header h2 {
+    font-size: 2.7rem;
+  }
+
+  .news-deck {
+    margin-block: 32px;
+  }
+
+  .news-copy-grid {
+    gap: 56px;
+    padding-block: 44px;
+  }
+}
