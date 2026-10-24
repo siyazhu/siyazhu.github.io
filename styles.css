@@ -1746,6 +1746,97 @@ h3 {
   }
 }
 
+.talk-article {
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 100px;
+}
+
+.talk-header h2 {
+  max-width: 980px;
+  margin-bottom: 18px;
+  font-size: 2rem;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+
+.talk-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.talk-description {
+  max-width: 900px;
+  margin-bottom: 22px;
+  color: var(--graphite);
+}
+
+.talk-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 24px;
+}
+
+.talk-file-meta,
+.talk-preview-note {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.talk-preview {
+  border-block: 1px solid var(--line);
+}
+
+.talk-preview summary {
+  padding: 16px 0;
+  color: var(--teal);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.talk-preview summary:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+}
+
+.talk-preview iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  min-height: 300px;
+  max-height: 80vh;
+  border: 0;
+  margin-bottom: 16px;
+  background: var(--surface);
+}
+
+.talk-preview-note {
+  margin: 12px 0 0;
+}
+
+.section.talk-section {
+  padding-bottom: 0;
+}
+
+@media (max-width: 560px) {
+  .talk-header h2 {
+    font-size: 1.5rem;
+    line-height: 1.45;
+  }
+
+  .talk-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+}
+
 /* Denser desktop rhythm */
 @media (min-width: 901px) {
   .site-header {

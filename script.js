@@ -13,3 +13,14 @@ const setHeaderState = () => {
 
 setHeaderState();
 window.addEventListener("scroll", setHeaderState, { passive: true });
+
+// Load the external viewer only when a reader expands the presentation.
+document.querySelectorAll("[data-presentation-preview]").forEach((preview) => {
+  preview.addEventListener("toggle", () => {
+    const frame = preview.querySelector("iframe[data-src]");
+    if (preview.open && frame) {
+      frame.src = frame.dataset.src;
+      frame.removeAttribute("data-src");
+    }
+  });
+});
